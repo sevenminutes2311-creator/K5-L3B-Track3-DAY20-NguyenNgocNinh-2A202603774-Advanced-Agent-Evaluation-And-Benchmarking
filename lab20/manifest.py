@@ -12,6 +12,7 @@ from pathlib import Path
 import yaml
 
 from .common import BENCH_DIR, CONFIG, HARNESS_DIR, ROOT, SLICES, load_yaml
+from . import preflight
 from .preflight import check_lockfile, sha256_file, tree_sha256, verify_harness_pin
 
 SHA1_RE = re.compile(r"^[0-9a-f]{40}$")
